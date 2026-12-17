@@ -1,13 +1,13 @@
-docker_network.taskflow: Refreshing state... [id=2260755ff9cdd51cf73d1b5231879debd5a07374c38f571dcfcfcbb73360e442]
-docker_image.taskflow["backend"]: Refreshing state... [id=sha256:8ce4389c056b069c51b8d85a436e5893735ee7d967b0392eb2a05e39cca603c2localhost:5000/ssed-backend:1.0.0]
+docker_image.taskflow["frontend"]: Refreshing state... [id=sha256:eebf417ba605cce213c95b0b31f75a2a216e9acc19bc5e4568d094b6b2d61adflocalhost:5000/ssed-frontend:1.0.0]
+docker_network.taskflow: Refreshing state... [id=434d0cec8ed2d77d0985c811749cd3cd6cdd1751c004ef0ab4bef48587b9be7c]
 docker_image.taskflow["redis"]: Refreshing state... [id=sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fberedis:7-alpine]
 docker_volume.postgres: Refreshing state... [id=ssed-terraform-postgres]
+docker_image.taskflow["backend"]: Refreshing state... [id=sha256:8ce4389c056b069c51b8d85a436e5893735ee7d967b0392eb2a05e39cca603c2localhost:5000/ssed-backend:1.0.0]
 docker_image.taskflow["postgres"]: Refreshing state... [id=sha256:81e77a4833487b8132fe4b00bedd39dc3f74b8641e387f19312a48f7de218c2epostgres:16-alpine]
-docker_image.taskflow["frontend"]: Refreshing state... [id=sha256:eebf417ba605cce213c95b0b31f75a2a216e9acc19bc5e4568d094b6b2d61adflocalhost:5000/ssed-frontend:1.0.0]
-docker_container.redis: Refreshing state... [id=346ffa67443f1c0110bb93f6c9f696cdb3865765b842346e6b2bdbf70541d365]
-docker_container.postgres: Refreshing state... [id=7b4d8b018c02dc7331c65dc4045ad5e3ccb7590ae8c449cd8b798b73411caafa]
-docker_container.backend: Refreshing state... [id=133d70903ccf61cce71a9ca1be8901d4e81823e717c2deb9f6c713125a2cefb1]
-docker_container.frontend: Refreshing state... [id=74538b899bd1c3c2cc2da4f270ebd3d08639cfb8256e24cd505e632918e9a09a]
+docker_container.postgres: Refreshing state... [id=851be30173005de754e3c4ab330e71a799c0874e32d2b9c697efc108fb5e18da]
+docker_container.redis: Refreshing state... [id=b485d506c64499382aeec7914d8a01f60204439df98be9ded07584492f03aa4c]
+docker_container.backend: Refreshing state... [id=da533aec8c14ca34f324e73b394071a5c25afb602a7b88155aa6ab7b834a1d40]
+docker_container.frontend: Refreshing state... [id=defd0616ec5c6188185b6a06b08d2446a98ef3e0dbf9844fe344561ee26fcd70]
 
 Terraform used the selected providers to generate the following execution
 plan. Resource actions are indicated with the following symbols:
@@ -32,8 +32,8 @@ Terraform will perform the following actions:
         ] -> null
       - env                                         = (sensitive value) -> null
       - group_add                                   = [] -> null
-      - hostname                                    = "133d70903ccf" -> null
-      - id                                          = "133d70903ccf61cce71a9ca1be8901d4e81823e717c2deb9f6c713125a2cefb1" -> null
+      - hostname                                    = "da533aec8c14" -> null
+      - id                                          = "da533aec8c14ca34f324e73b394071a5c25afb602a7b88155aa6ab7b834a1d40" -> null
       - image                                       = "sha256:8ce4389c056b069c51b8d85a436e5893735ee7d967b0392eb2a05e39cca603c2" -> null
       - init                                        = false -> null
       - ipc_mode                                    = "private" -> null
@@ -52,7 +52,7 @@ Terraform will perform the following actions:
               - global_ipv6_prefix_length = 0
               - ip_address                = "172.22.0.4"
               - ip_prefix_length          = 16
-              - mac_address               = "4e:f7:1d:f2:c8:66"
+              - mac_address               = "7a:73:8a:75:e7:05"
               - network_name              = "ssed-terraform"
                 # (2 unchanged attributes hidden)
             },
@@ -121,8 +121,8 @@ Terraform will perform the following actions:
         ] -> null
       - env                                         = [] -> null
       - group_add                                   = [] -> null
-      - hostname                                    = "74538b899bd1" -> null
-      - id                                          = "74538b899bd1c3c2cc2da4f270ebd3d08639cfb8256e24cd505e632918e9a09a" -> null
+      - hostname                                    = "defd0616ec5c" -> null
+      - id                                          = "defd0616ec5c6188185b6a06b08d2446a98ef3e0dbf9844fe344561ee26fcd70" -> null
       - image                                       = "sha256:eebf417ba605cce213c95b0b31f75a2a216e9acc19bc5e4568d094b6b2d61adf" -> null
       - init                                        = false -> null
       - ipc_mode                                    = "private" -> null
@@ -141,7 +141,7 @@ Terraform will perform the following actions:
               - global_ipv6_prefix_length = 0
               - ip_address                = "172.22.0.5"
               - ip_prefix_length          = 16
-              - mac_address               = "72:9e:e0:e6:1b:69"
+              - mac_address               = "fa:3f:2d:94:b1:49"
               - network_name              = "ssed-terraform"
                 # (2 unchanged attributes hidden)
             },
@@ -204,8 +204,8 @@ Terraform will perform the following actions:
         ] -> null
       - env                                         = (sensitive value) -> null
       - group_add                                   = [] -> null
-      - hostname                                    = "7b4d8b018c02" -> null
-      - id                                          = "7b4d8b018c02dc7331c65dc4045ad5e3ccb7590ae8c449cd8b798b73411caafa" -> null
+      - hostname                                    = "851be3017300" -> null
+      - id                                          = "851be30173005de754e3c4ab330e71a799c0874e32d2b9c697efc108fb5e18da" -> null
       - image                                       = "sha256:81e77a4833487b8132fe4b00bedd39dc3f74b8641e387f19312a48f7de218c2e" -> null
       - init                                        = false -> null
       - ipc_mode                                    = "private" -> null
@@ -224,7 +224,7 @@ Terraform will perform the following actions:
               - global_ipv6_prefix_length = 0
               - ip_address                = "172.22.0.3"
               - ip_prefix_length          = 16
-              - mac_address               = "9e:9f:32:3e:1c:3a"
+              - mac_address               = "ce:be:cc:71:c1:09"
               - network_name              = "ssed-terraform"
                 # (2 unchanged attributes hidden)
             },
@@ -330,8 +330,8 @@ Terraform will perform the following actions:
         ] -> null
       - env                                         = [] -> null
       - group_add                                   = [] -> null
-      - hostname                                    = "346ffa67443f" -> null
-      - id                                          = "346ffa67443f1c0110bb93f6c9f696cdb3865765b842346e6b2bdbf70541d365" -> null
+      - hostname                                    = "b485d506c644" -> null
+      - id                                          = "b485d506c64499382aeec7914d8a01f60204439df98be9ded07584492f03aa4c" -> null
       - image                                       = "sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe" -> null
       - init                                        = false -> null
       - ipc_mode                                    = "private" -> null
@@ -350,7 +350,7 @@ Terraform will perform the following actions:
               - global_ipv6_prefix_length = 0
               - ip_address                = "172.22.0.2"
               - ip_prefix_length          = 16
-              - mac_address               = "b6:37:a3:57:11:52"
+              - mac_address               = "ca:77:ff:fd:1b:c4"
               - network_name              = "ssed-terraform"
                 # (2 unchanged attributes hidden)
             },
@@ -439,7 +439,7 @@ Terraform will perform the following actions:
   - resource "docker_network" "taskflow" {
       - attachable   = false -> null
       - driver       = "bridge" -> null
-      - id           = "2260755ff9cdd51cf73d1b5231879debd5a07374c38f571dcfcfcbb73360e442" -> null
+      - id           = "434d0cec8ed2d77d0985c811749cd3cd6cdd1751c004ef0ab4bef48587b9be7c" -> null
       - ingress      = false -> null
       - internal     = false -> null
       - ipam_driver  = "default" -> null
@@ -473,23 +473,23 @@ Plan: 0 to add, 0 to change, 10 to destroy.
 
 Changes to Outputs:
   - app_url = "http://127.0.0.1:8083" -> null
-docker_container.frontend: Destroying... [id=74538b899bd1c3c2cc2da4f270ebd3d08639cfb8256e24cd505e632918e9a09a]
+docker_container.frontend: Destroying... [id=defd0616ec5c6188185b6a06b08d2446a98ef3e0dbf9844fe344561ee26fcd70]
 docker_container.frontend: Destruction complete after 1s
-docker_container.backend: Destroying... [id=133d70903ccf61cce71a9ca1be8901d4e81823e717c2deb9f6c713125a2cefb1]
-docker_container.backend: Destruction complete after 0s
-docker_container.redis: Destroying... [id=346ffa67443f1c0110bb93f6c9f696cdb3865765b842346e6b2bdbf70541d365]
-docker_container.postgres: Destroying... [id=7b4d8b018c02dc7331c65dc4045ad5e3ccb7590ae8c449cd8b798b73411caafa]
-docker_container.postgres: Destruction complete after 1s
-docker_volume.postgres: Destroying... [id=ssed-terraform-postgres]
-docker_container.redis: Destruction complete after 2s
-docker_network.taskflow: Destroying... [id=2260755ff9cdd51cf73d1b5231879debd5a07374c38f571dcfcfcbb73360e442]
-docker_image.taskflow["frontend"]: Destroying... [id=sha256:eebf417ba605cce213c95b0b31f75a2a216e9acc19bc5e4568d094b6b2d61adflocalhost:5000/ssed-frontend:1.0.0]
+docker_container.backend: Destroying... [id=da533aec8c14ca34f324e73b394071a5c25afb602a7b88155aa6ab7b834a1d40]
+docker_container.backend: Destruction complete after 1s
+docker_container.redis: Destroying... [id=b485d506c64499382aeec7914d8a01f60204439df98be9ded07584492f03aa4c]
+docker_container.postgres: Destroying... [id=851be30173005de754e3c4ab330e71a799c0874e32d2b9c697efc108fb5e18da]
+docker_container.redis: Destruction complete after 0s
+docker_container.postgres: Destruction complete after 0s
 docker_image.taskflow["backend"]: Destroying... [id=sha256:8ce4389c056b069c51b8d85a436e5893735ee7d967b0392eb2a05e39cca603c2localhost:5000/ssed-backend:1.0.0]
+docker_network.taskflow: Destroying... [id=434d0cec8ed2d77d0985c811749cd3cd6cdd1751c004ef0ab4bef48587b9be7c]
+docker_volume.postgres: Destroying... [id=ssed-terraform-postgres]
 docker_image.taskflow["redis"]: Destroying... [id=sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fberedis:7-alpine]
-docker_image.taskflow["postgres"]: Destroying... [id=sha256:81e77a4833487b8132fe4b00bedd39dc3f74b8641e387f19312a48f7de218c2epostgres:16-alpine]
-docker_image.taskflow["frontend"]: Destruction complete after 0s
-docker_image.taskflow["redis"]: Destruction complete after 0s
 docker_image.taskflow["backend"]: Destruction complete after 0s
+docker_image.taskflow["frontend"]: Destroying... [id=sha256:eebf417ba605cce213c95b0b31f75a2a216e9acc19bc5e4568d094b6b2d61adflocalhost:5000/ssed-frontend:1.0.0]
+docker_image.taskflow["frontend"]: Destruction complete after 0s
+docker_image.taskflow["postgres"]: Destroying... [id=sha256:81e77a4833487b8132fe4b00bedd39dc3f74b8641e387f19312a48f7de218c2epostgres:16-alpine]
+docker_image.taskflow["redis"]: Destruction complete after 0s
 docker_image.taskflow["postgres"]: Destruction complete after 0s
 docker_volume.postgres: Destruction complete after 2s
 docker_network.taskflow: Destruction complete after 3s
