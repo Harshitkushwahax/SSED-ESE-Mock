@@ -17,7 +17,7 @@ fi
 cd "$(dirname "$0")/.."
 ssh_opts=(-i "$ssh_key" -o BatchMode=yes)
 ssh "${ssh_opts[@]}" "$vm" 'cloud-init status --wait && mkdir -p ~/ssed-taskflow'
-tar -cf - docker-compose.yml backend/db/init.sql | ssh "${ssh_opts[@]}" "$vm" \
+tar -cf - docker-compose.yml backend/db/init.sql vm/compose.override.yml | ssh "${ssh_opts[@]}" "$vm" \
   'tar -xf - -C ~/ssed-taskflow'
 
 ssh "${ssh_opts[@]}" "$vm" "bash -s -- '$registry'" <<'REMOTE'
@@ -58,8 +58,9 @@ ENV
 fi
 
 export TASKFLOW_REGISTRY=$registry TASKFLOW_HTTP_PORT=80 TASKFLOW_BIND_IP=0.0.0.0
-docker compose pull
-docker compose up -d --no-build --wait
-docker compose ps
+compose=(docker compose -f docker-compose.yml -f vm/compose.override.yml)
+"${compose[@]}" pull
+"${compose[@]}" up -d --no-build --wait
+"${compose[@]}" ps
 sudo ufw status
 REMOTE
